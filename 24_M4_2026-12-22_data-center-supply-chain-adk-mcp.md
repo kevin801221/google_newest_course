@@ -250,6 +250,6 @@ Python 或 SQL。LLM 只負責抽取條款和數字。
 
 ---
 
-[← #23 用 Antigravity 2.0 與 Agents CLI 自動化完整代理開發生命週期（ADLC）](./23_M3_2026-06-05_antigravity-2-adlc-automation.md)
+[← #23 用 Antigravity 2.0 與 Agents CLI 自動化完整代理開發生命週期（ADLC）](./23_M3_2026-06-05_antigravity-2-adlc-automation.md) ｜ [#25 Gemma 4 正式上線：Model Armor、ADK 與觀測 →](./25_M5_2026-04-18_gemma-4-production-stack.md)
 
 [📚 返回課程總索引](./README.md)
